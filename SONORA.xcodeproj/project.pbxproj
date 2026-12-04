@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9F0E5C2839152B80EE3491BA /* SonoraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E143C4F680C5ECCDFA9D15D /* SonoraApp.swift */; };
+		F7782315CC1139D18B4047EE /* DSPParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6AD1CABDEE2BEBEDA6740F /* DSPParameters.swift */; };
+		FF287AA403C4C283CD6C280F /* PresetsLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081B21A0619BB782E3DB50E9 /* PresetsLibrary.swift */; };
+		B225337412C95B522740CEF1 /* AudioDeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3C184381A920726F8C84D5 /* AudioDeviceModel.swift */; };
+		8D267F1299EDD93ED72D16E9 /* CoreAudioDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 928A281A132A051D6233F3B4 /* CoreAudioDeviceManager.swift */; };
+		E82A08CB1D21B3EB4DBCCE52 /* SystemAudioTapEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D91E1A2C64D340A5843F4CEE /* SystemAudioTapEngine.swift */; };
+		01AFBEFDFA19D20CEB4F9804 /* VirtualDriverBridgeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B7F2D7766DD93773E868AB3 /* VirtualDriverBridgeEngine.swift */; };
+		D82EA0CEF87031904CDA228E /* InAppStudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 170F59201A6A27B578F83E35 /* InAppStudioEngine.swift */; };
+		6E4011B97B1E4339F4E73EEB /* AudioEngineController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAF41AB5E06C71E6CEB94C0 /* AudioEngineController.swift */; };
+		C018D1BA0456E1C5A4C1BB5D /* LaunchAtLoginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E3D50125BACD6E221199DA8 /* LaunchAtLoginManager.swift */; };
+		6171568FEE2B98A5C1A8E091 /* SonoraTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57A01DCA38108682A82217C /* SonoraTheme.swift */; };
+		54D589AE3AB5CAD925C6266D /* SonoraLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51730F9543DF0AB4488CE5B8 /* SonoraLogoView.swift */; };
+		12F95C07BDAD8E6903C562D2 /* AnimatedToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BC738054BA9395A920482E /* AnimatedToggle.swift */; };
+		6C561FC9228EE96F8340A647 /* PrecisionSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB37CAAF81B6117E567C1BB0 /* PrecisionSlider.swift */; };
+		C1771FAC9F38E1EDAF5C54F5 /* LevelMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E6FF8AF951302876407E6A3 /* LevelMeterView.swift */; };
+		3AF0DFD89743CA167387FFE0 /* StudioTransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A568F047A9CBC01CC2379B /* StudioTransportBar.swift */; };
+		5C8F72C0E74DC793ACBAFFCA /* SpectrumVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8875106D2D0563EAD9B6FCA9 /* SpectrumVisualizerView.swift */; };
+		FF57B3934C97CD43F1FC3391 /* OverviewStageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65C571EBE0269A50A872E64 /* OverviewStageView.swift */; };
+		22CD319C56D73D8897B70814 /* BassBoostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15C194223820E4E96D6C417 /* BassBoostView.swift */; };
+		130D880331DE059D2BD22EE8 /* EqualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6270174B90FBCF769DD18C50 /* EqualizerView.swift */; };
+		B33749D4D46DBAFE479006E3 /* DynamicsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A32174B00E699AD38361232 /* DynamicsView.swift */; };
+		967EEDBD7DA834715A1C444A /* EffectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F4ED1C331B630FB94CF6C3 /* EffectsView.swift */; };
+		2369ED7AF517AD1039793BF2 /* SoundModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50229C6A2330DB2CD4C45571 /* SoundModesView.swift */; };
+		576624027B4B3F284CDA8547 /* AudioRoutingSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419D73186D338DD5FD6FD36B /* AudioRoutingSettingsView.swift */; };
+		15FA51188FB75D64E9F33C3B /* MainShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B03E0391D4D710675D5692 /* MainShellView.swift */; };
+		F0071ACF07639F4159FD3174 /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159474C0A770FA5DCC7FC23C /* MenuBarPopoverView.swift */; };
+		21FE62A755D39E5662F14C22 /* SonoraDSPKernel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 177952E9DB8EE8B8F85CFCF6 /* SonoraDSPKernel.cpp */; };
+		51BDAFDB636910D96312D067 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EAEF120F7C7D5320CC5610E6 /* SwiftUI.framework */; };
+		BBB91EB5936CE36921F966EA /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B681FDD8BC1FB35331E0374F /* AppKit.framework */; };
+		BB8C7902554C67815B495BA9 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE4E37A27D7EDDD937E022DA /* AVFoundation.framework */; };
+		230DDF60DD9633610D89D439 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A88884EDEFD88737A5D2E9AC /* CoreAudio.framework */; };
+		0801757ED27B3D66F665690E /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AA9383AC6967D7554DF31EC /* AudioToolbox.framework */; };
+		22175122C785B20C7F0A935A /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 919B66699945C230C4E27A1C /* Accelerate.framework */; };
+		8C68E3C82233DC4B13092D1B /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 24441AD4422BC4820AEA1228 /* ServiceManagement.framework */; };
+		2356434E27C6610188924AA9 /* SonoraVirtualAudio.c in Sources */ = {isa = PBXBuildFile; fileRef = EE15ACCCF057E283A0A8D2C3 /* SonoraVirtualAudio.c */; };
+		850A98D6EECAA14E8BA4D19B /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7C5C84F9057B91F16CB5130 /* CoreFoundation.framework */; };
+		04828A874B70C5BA706160FA /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A88884EDEFD88737A5D2E9AC /* CoreAudio.framework */; };
+		496549E4A66390A43557C2B9 /* SonoraDSPTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FE79B8AF5D7FDFC7D865F9 /* SonoraDSPTests.swift */; };
+		428682CE3DD93A3340AAAA47 /* SonoraDSPKernel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 177952E9DB8EE8B8F85CFCF6 /* SonoraDSPKernel.cpp */; };
+		BB677DB8350E421594E15A44 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 919B66699945C230C4E27A1C /* Accelerate.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6E143C4F680C5ECCDFA9D15D /* SonoraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SonoraApp.swift"; path = "Sources/SonoraApp/SonoraApp.swift"; sourceTree = "<group>"; };
+		8E6AD1CABDEE2BEBEDA6740F /* DSPParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DSPParameters.swift"; path = "Sources/SonoraApp/Models/DSPParameters.swift"; sourceTree = "<group>"; };
+		081B21A0619BB782E3DB50E9 /* PresetsLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PresetsLibrary.swift"; path = "Sources/SonoraApp/Models/PresetsLibrary.swift"; sourceTree = "<group>"; };
+		0A3C184381A920726F8C84D5 /* AudioDeviceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioDeviceModel.swift"; path = "Sources/SonoraApp/Models/AudioDeviceModel.swift"; sourceTree = "<group>"; };
+		928A281A132A051D6233F3B4 /* CoreAudioDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CoreAudioDeviceManager.swift"; path = "Sources/SonoraApp/Audio/CoreAudioDeviceManager.swift"; sourceTree = "<group>"; };
+		D91E1A2C64D340A5843F4CEE /* SystemAudioTapEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SystemAudioTapEngine.swift"; path = "Sources/SonoraApp/Audio/SystemAudioTapEngine.swift"; sourceTree = "<group>"; };
+		7B7F2D7766DD93773E868AB3 /* VirtualDriverBridgeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VirtualDriverBridgeEngine.swift"; path = "Sources/SonoraApp/Audio/VirtualDriverBridgeEngine.swift"; sourceTree = "<group>"; };
+		170F59201A6A27B578F83E35 /* InAppStudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InAppStudioEngine.swift"; path = "Sources/SonoraApp/Audio/InAppStudioEngine.swift"; sourceTree = "<group>"; };
+		2FAF41AB5E06C71E6CEB94C0 /* AudioEngineController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioEngineController.swift"; path = "Sources/SonoraApp/Audio/AudioEngineController.swift"; sourceTree = "<group>"; };
+		2E3D50125BACD6E221199DA8 /* LaunchAtLoginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LaunchAtLoginManager.swift"; path = "Sources/SonoraApp/Audio/LaunchAtLoginManager.swift"; sourceTree = "<group>"; };
+		A57A01DCA38108682A82217C /* SonoraTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SonoraTheme.swift"; path = "Sources/SonoraApp/Theme/SonoraTheme.swift"; sourceTree = "<group>"; };
+		51730F9543DF0AB4488CE5B8 /* SonoraLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SonoraLogoView.swift"; path = "Sources/SonoraApp/Theme/SonoraLogoView.swift"; sourceTree = "<group>"; };
+		20BC738054BA9395A920482E /* AnimatedToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnimatedToggle.swift"; path = "Sources/SonoraApp/Components/AnimatedToggle.swift"; sourceTree = "<group>"; };
+		EB37CAAF81B6117E567C1BB0 /* PrecisionSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PrecisionSlider.swift"; path = "Sources/SonoraApp/Components/PrecisionSlider.swift"; sourceTree = "<group>"; };
+		1E6FF8AF951302876407E6A3 /* LevelMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LevelMeterView.swift"; path = "Sources/SonoraApp/Components/LevelMeterView.swift"; sourceTree = "<group>"; };
+		55A568F047A9CBC01CC2379B /* StudioTransportBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudioTransportBar.swift"; path = "Sources/SonoraApp/Components/StudioTransportBar.swift"; sourceTree = "<group>"; };
+		8875106D2D0563EAD9B6FCA9 /* SpectrumVisualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SpectrumVisualizerView.swift"; path = "Sources/SonoraApp/Views/SpectrumVisualizerView.swift"; sourceTree = "<group>"; };
+		E65C571EBE0269A50A872E64 /* OverviewStageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OverviewStageView.swift"; path = "Sources/SonoraApp/Views/OverviewStageView.swift"; sourceTree = "<group>"; };
+		F15C194223820E4E96D6C417 /* BassBoostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BassBoostView.swift"; path = "Sources/SonoraApp/Views/BassBoostView.swift"; sourceTree = "<group>"; };
+		6270174B90FBCF769DD18C50 /* EqualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EqualizerView.swift"; path = "Sources/SonoraApp/Views/EqualizerView.swift"; sourceTree = "<group>"; };
+		6A32174B00E699AD38361232 /* DynamicsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DynamicsView.swift"; path = "Sources/SonoraApp/Views/DynamicsView.swift"; sourceTree = "<group>"; };
+		99F4ED1C331B630FB94CF6C3 /* EffectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EffectsView.swift"; path = "Sources/SonoraApp/Views/EffectsView.swift"; sourceTree = "<group>"; };
+		50229C6A2330DB2CD4C45571 /* SoundModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SoundModesView.swift"; path = "Sources/SonoraApp/Views/SoundModesView.swift"; sourceTree = "<group>"; };
+		419D73186D338DD5FD6FD36B /* AudioRoutingSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioRoutingSettingsView.swift"; path = "Sources/SonoraApp/Views/AudioRoutingSettingsView.swift"; sourceTree = "<group>"; };
+		E4B03E0391D4D710675D5692 /* MainShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainShellView.swift"; path = "Sources/SonoraApp/Views/MainShellView.swift"; sourceTree = "<group>"; };
+		159474C0A770FA5DCC7FC23C /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MenuBarPopoverView.swift"; path = "Sources/SonoraApp/Views/MenuBarPopoverView.swift"; sourceTree = "<group>"; };
+		177952E9DB8EE8B8F85CFCF6 /* SonoraDSPKernel.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = "SonoraDSPKernel.cpp"; path = "Sources/CSonoraDSP/SonoraDSPKernel.cpp"; sourceTree = "<group>"; };
+		7696680CA2C06CFC8C56EA02 /* SonoraDSP.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "SonoraDSP.h"; path = "Sources/CSonoraDSP/include/SonoraDSP.h"; sourceTree = "<group>"; };
+		81C0B5EE05B59F5F2FD79252 /* module.modulemap */ = {isa = PBXFileReference; lastKnownFileType = text; name = "module.modulemap"; path = "Sources/CSonoraDSP/include/module.modulemap"; sourceTree = "<group>"; };
+		EE15ACCCF057E283A0A8D2C3 /* SonoraVirtualAudio.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "SonoraVirtualAudio.c"; path = "Driver/SonoraVirtualAudio.c"; sourceTree = "<group>"; };
+		42E9EAFD829061D0906F3B1E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Driver/Info.plist"; sourceTree = "<group>"; };
+		3DAFA54623B7C9FD53B44BCD /* install_driver.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = "install_driver.sh"; path = "Driver/install_driver.sh"; sourceTree = "<group>"; };
+		CF99BCFA35AE4AE8F65E1CFD /* uninstall_driver.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = "uninstall_driver.sh"; path = "Driver/uninstall_driver.sh"; sourceTree = "<group>"; };
+		90FE79B8AF5D7FDFC7D865F9 /* SonoraDSPTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SonoraDSPTests.swift"; path = "Tests/SonoraDSPTests/SonoraDSPTests.swift"; sourceTree = "<group>"; };
+		AFBFB48597D6EAF1F0A072CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Sources/SonoraApp/Info.plist"; sourceTree = "<group>"; };
+		DF69B0EA22E914039F0072D8 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Package.swift"; path = "Package.swift"; sourceTree = "<group>"; };
+		460C12860EBE8E6E4BAEA9CF /* build.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = "build.sh"; path = "build.sh"; sourceTree = "<group>"; };
+		420F843865A23AEF2AC3E617 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = "README.md"; path = "README.md"; sourceTree = "<group>"; };
+		5063A3A675D54A682D941DF9 /* SONORA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SONORA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		838249A4EDFB08DE07BFECD7 /* SonoraVirtualAudio.driver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SonoraVirtualAudio.driver; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEB4C6519C76E5667583DA21 /* SonoraDSPTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SonoraDSPTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EAEF120F7C7D5320CC5610E6 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B681FDD8BC1FB35331E0374F /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		FE4E37A27D7EDDD937E022DA /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		A88884EDEFD88737A5D2E9AC /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		2AA9383AC6967D7554DF31EC /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		919B66699945C230C4E27A1C /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		24441AD4422BC4820AEA1228 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		E7C5C84F9057B91F16CB5130 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E11BAECE2F0F99D25855549 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51BDAFDB636910D96312D067 /* SwiftUI.framework */,
+				BBB91EB5936CE36921F966EA /* AppKit.framework */,
+				BB8C7902554C67815B495BA9 /* AVFoundation.framework */,
+				230DDF60DD9633610D89D439 /* CoreAudio.framework */,
+				0801757ED27B3D66F665690E /* AudioToolbox.framework */,
+				22175122C785B20C7F0A935A /* Accelerate.framework */,
+				8C68E3C82233DC4B13092D1B /* ServiceManagement.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DADE5791DE9B883FE25548CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				850A98D6EECAA14E8BA4D19B /* CoreFoundation.framework */,
+				04828A874B70C5BA706160FA /* CoreAudio.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A003897F46D862EA69DD8B18 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB677DB8350E421594E15A44 /* Accelerate.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		851AAB9C48BB21B0C2C1AD12 = {
+			isa = PBXGroup;
+			children = (
+				698A7A76C07A1B3A761D394E /* SonoraApp */,
+				F9A1A8AFF5196D641ECC8407 /* CSonoraDSP */,
+				76EA8700E3F216234572BCBB /* Driver */,
+				F9E104E009298FB4F2537B19 /* Tests */,
+				DF69B0EA22E914039F0072D8 /* Package.swift */,
+				460C12860EBE8E6E4BAEA9CF /* build.sh */,
+				420F843865A23AEF2AC3E617 /* README.md */,
+				AAF0184D98A6BE4C02493056 /* Frameworks */,
+				C769FEA752C22F7B25D62158 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		698A7A76C07A1B3A761D394E /* SonoraApp */ = {
+			isa = PBXGroup;
+			children = (
+				6E143C4F680C5ECCDFA9D15D /* SonoraApp.swift */,
+				8E6AD1CABDEE2BEBEDA6740F /* DSPParameters.swift */,
+				081B21A0619BB782E3DB50E9 /* PresetsLibrary.swift */,
+				0A3C184381A920726F8C84D5 /* AudioDeviceModel.swift */,
+				928A281A132A051D6233F3B4 /* CoreAudioDeviceManager.swift */,
+				D91E1A2C64D340A5843F4CEE /* SystemAudioTapEngine.swift */,
+				7B7F2D7766DD93773E868AB3 /* VirtualDriverBridgeEngine.swift */,
+				170F59201A6A27B578F83E35 /* InAppStudioEngine.swift */,
+				2FAF41AB5E06C71E6CEB94C0 /* AudioEngineController.swift */,
+				2E3D50125BACD6E221199DA8 /* LaunchAtLoginManager.swift */,
+				A57A01DCA38108682A82217C /* SonoraTheme.swift */,
+				51730F9543DF0AB4488CE5B8 /* SonoraLogoView.swift */,
+				20BC738054BA9395A920482E /* AnimatedToggle.swift */,
+				EB37CAAF81B6117E567C1BB0 /* PrecisionSlider.swift */,
+				1E6FF8AF951302876407E6A3 /* LevelMeterView.swift */,
+				55A568F047A9CBC01CC2379B /* StudioTransportBar.swift */,
+				8875106D2D0563EAD9B6FCA9 /* SpectrumVisualizerView.swift */,
+				E65C571EBE0269A50A872E64 /* OverviewStageView.swift */,
+				F15C194223820E4E96D6C417 /* BassBoostView.swift */,
+				6270174B90FBCF769DD18C50 /* EqualizerView.swift */,
+				6A32174B00E699AD38361232 /* DynamicsView.swift */,
+				99F4ED1C331B630FB94CF6C3 /* EffectsView.swift */,
+				50229C6A2330DB2CD4C45571 /* SoundModesView.swift */,
+				419D73186D338DD5FD6FD36B /* AudioRoutingSettingsView.swift */,
+				E4B03E0391D4D710675D5692 /* MainShellView.swift */,
+				159474C0A770FA5DCC7FC23C /* MenuBarPopoverView.swift */,
+				AFBFB48597D6EAF1F0A072CC /* Info.plist */,
+			);
+			name = SonoraApp;
+			sourceTree = "<group>";
+		};
+		F9A1A8AFF5196D641ECC8407 /* CSonoraDSP */ = {
+			isa = PBXGroup;
+			children = (
+				177952E9DB8EE8B8F85CFCF6 /* SonoraDSPKernel.cpp */,
+				7696680CA2C06CFC8C56EA02 /* SonoraDSP.h */,
+				81C0B5EE05B59F5F2FD79252 /* module.modulemap */,
+			);
+			name = CSonoraDSP;
+			sourceTree = "<group>";
+		};
+		76EA8700E3F216234572BCBB /* Driver */ = {
+			isa = PBXGroup;
+			children = (
+				EE15ACCCF057E283A0A8D2C3 /* SonoraVirtualAudio.c */,
+				42E9EAFD829061D0906F3B1E /* Info.plist */,
+				3DAFA54623B7C9FD53B44BCD /* install_driver.sh */,
+				CF99BCFA35AE4AE8F65E1CFD /* uninstall_driver.sh */,
+			);
+			name = Driver;
+			sourceTree = "<group>";
+		};
+		F9E104E009298FB4F2537B19 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				90FE79B8AF5D7FDFC7D865F9 /* SonoraDSPTests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		AAF0184D98A6BE4C02493056 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EAEF120F7C7D5320CC5610E6 /* SwiftUI.framework */,
+				B681FDD8BC1FB35331E0374F /* AppKit.framework */,
+				FE4E37A27D7EDDD937E022DA /* AVFoundation.framework */,
+				A88884EDEFD88737A5D2E9AC /* CoreAudio.framework */,
+				2AA9383AC6967D7554DF31EC /* AudioToolbox.framework */,
+				919B66699945C230C4E27A1C /* Accelerate.framework */,
+				24441AD4422BC4820AEA1228 /* ServiceManagement.framework */,
+				E7C5C84F9057B91F16CB5130 /* CoreFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C769FEA752C22F7B25D62158 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5063A3A675D54A682D941DF9 /* SONORA.app */,
+				838249A4EDFB08DE07BFECD7 /* SonoraVirtualAudio.driver */,
+				DEB4C6519C76E5667583DA21 /* SonoraDSPTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C7C2902503B61B632EF2EDA7 /* SONORA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81F49444CB2F6C145A55E68B /* Build configuration list for PBXNativeTarget "SONORA" */;
+			buildPhases = (
+				19DEBD7C556826355AD3BAB0 /* Sources */,
+				0E11BAECE2F0F99D25855549 /* Frameworks */,
+				A1C095E80DD6ECE2EEB4778A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SONORA;
+			productName = SONORA;
+			productReference = 5063A3A675D54A682D941DF9 /* SONORA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CBCA4EEF617BE5B044F471CA /* SonoraVirtualAudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6B170C5E09A6150C84B3EB4 /* Build configuration list for PBXNativeTarget "SonoraVirtualAudio" */;
+			buildPhases = (
+				41029537DE9AF48B88FA9884 /* Sources */,
+				DADE5791DE9B883FE25548CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SonoraVirtualAudio;
+			productName = SonoraVirtualAudio;
+			productReference = 838249A4EDFB08DE07BFECD7 /* SonoraVirtualAudio.driver */;
+			productType = "com.apple.product-type.bundle";
+		};
+		FD490B711F6F644751D909A8 /* SonoraDSPTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F2FE68143401B099A9F2E99 /* Build configuration list for PBXNativeTarget "SonoraDSPTests" */;
+			buildPhases = (
+				782885C19E577A5716F50E84 /* Sources */,
+				A003897F46D862EA69DD8B18 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SonoraDSPTests;
+			productName = SonoraDSPTests;
+			productReference = DEB4C6519C76E5667583DA21 /* SonoraDSPTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4907EFA227030F13220C7AA7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = AD1FAECF431DB1192FDD043C /* Build configuration list for PBXProject "SONORA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = 851AAB9C48BB21B0C2C1AD12;
+			productRefGroup = C769FEA752C22F7B25D62158 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C7C2902503B61B632EF2EDA7 /* SONORA */,
+				CBCA4EEF617BE5B044F471CA /* SonoraVirtualAudio */,
+				FD490B711F6F644751D909A8 /* SonoraDSPTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1C095E80DD6ECE2EEB4778A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19DEBD7C556826355AD3BAB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F0E5C2839152B80EE3491BA /* SonoraApp.swift */,
+				F7782315CC1139D18B4047EE /* DSPParameters.swift */,
+				FF287AA403C4C283CD6C280F /* PresetsLibrary.swift */,
+				B225337412C95B522740CEF1 /* AudioDeviceModel.swift */,
+				8D267F1299EDD93ED72D16E9 /* CoreAudioDeviceManager.swift */,
+				E82A08CB1D21B3EB4DBCCE52 /* SystemAudioTapEngine.swift */,
+				01AFBEFDFA19D20CEB4F9804 /* VirtualDriverBridgeEngine.swift */,
+				D82EA0CEF87031904CDA228E /* InAppStudioEngine.swift */,
+				6E4011B97B1E4339F4E73EEB /* AudioEngineController.swift */,
+				C018D1BA0456E1C5A4C1BB5D /* LaunchAtLoginManager.swift */,
+				6171568FEE2B98A5C1A8E091 /* SonoraTheme.swift */,
+				54D589AE3AB5CAD925C6266D /* SonoraLogoView.swift */,
+				12F95C07BDAD8E6903C562D2 /* AnimatedToggle.swift */,
+				6C561FC9228EE96F8340A647 /* PrecisionSlider.swift */,
+				C1771FAC9F38E1EDAF5C54F5 /* LevelMeterView.swift */,
+				3AF0DFD89743CA167387FFE0 /* StudioTransportBar.swift */,
+				5C8F72C0E74DC793ACBAFFCA /* SpectrumVisualizerView.swift */,
+				FF57B3934C97CD43F1FC3391 /* OverviewStageView.swift */,
+				22CD319C56D73D8897B70814 /* BassBoostView.swift */,
+				130D880331DE059D2BD22EE8 /* EqualizerView.swift */,
+				B33749D4D46DBAFE479006E3 /* DynamicsView.swift */,
+				967EEDBD7DA834715A1C444A /* EffectsView.swift */,
+				2369ED7AF517AD1039793BF2 /* SoundModesView.swift */,
+				576624027B4B3F284CDA8547 /* AudioRoutingSettingsView.swift */,
+				15FA51188FB75D64E9F33C3B /* MainShellView.swift */,
+				F0071ACF07639F4159FD3174 /* MenuBarPopoverView.swift */,
+				21FE62A755D39E5662F14C22 /* SonoraDSPKernel.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		41029537DE9AF48B88FA9884 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2356434E27C6610188924AA9 /* SonoraVirtualAudio.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		782885C19E577A5716F50E84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				496549E4A66390A43557C2B9 /* SonoraDSPTests.swift */,
+				428682CE3DD93A3340AAAA47 /* SonoraDSPKernel.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		393195A78D1A00C4A1A3A581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		51F2FFCAAA985AA2266B47B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A7D5D50E2CCDA79B7F9F20D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+				INFOPLIST_FILE = Sources/SonoraApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.experience;
+				PRODUCT_NAME = SONORA;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+			};
+			name = Debug;
+		};
+		63677A37EFA635F211C06BFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+				INFOPLIST_FILE = Sources/SonoraApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.experience;
+				PRODUCT_NAME = SONORA;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+			};
+			name = Release;
+		};
+		EDE4DF8CEB640417D5C47BE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = Driver/Info.plist;
+				MACH_O_TYPE = mh_bundle;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.driver;
+				PRODUCT_NAME = SonoraVirtualAudio;
+				WRAPPER_EXTENSION = driver;
+			};
+			name = Debug;
+		};
+		9E61566F2A1F60363385EFA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				GCC_OPTIMIZATION_LEVEL = 2;
+				INFOPLIST_FILE = Driver/Info.plist;
+				MACH_O_TYPE = mh_bundle;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.driver;
+				PRODUCT_NAME = SonoraVirtualAudio;
+				WRAPPER_EXTENSION = driver;
+			};
+			name = Release;
+		};
+		BD31FF6638D4E40DF0D4DB6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.tests;
+				PRODUCT_NAME = SonoraDSPTests;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+			};
+			name = Debug;
+		};
+		19139DDDA09B90D8DA8E3C53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonora.audio.tests;
+				PRODUCT_NAME = SonoraDSPTests;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Sources/CSonoraDSP/include";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD1FAECF431DB1192FDD043C /* Build configuration list for PBXProject "SONORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				393195A78D1A00C4A1A3A581 /* Debug */,
+				51F2FFCAAA985AA2266B47B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81F49444CB2F6C145A55E68B /* Build configuration list for PBXNativeTarget "SONORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7D5D50E2CCDA79B7F9F20D9 /* Debug */,
+				63677A37EFA635F211C06BFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D6B170C5E09A6150C84B3EB4 /* Build configuration list for PBXNativeTarget "SonoraVirtualAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDE4DF8CEB640417D5C47BE2 /* Debug */,
+				9E61566F2A1F60363385EFA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F2FE68143401B099A9F2E99 /* Build configuration list for PBXNativeTarget "SonoraDSPTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD31FF6638D4E40DF0D4DB6D /* Debug */,
+				19139DDDA09B90D8DA8E3C53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 4907EFA227030F13220C7AA7 /* Project object */;
+}

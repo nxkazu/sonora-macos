@@ -1,0 +1,4 @@
+module CSonoraDSP {
+    header "SonoraDSP.h"
+    export *
+}
